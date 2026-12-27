@@ -1,0 +1,46 @@
+{
+  "item": {
+    "id": "com.lst.My_King_him.better2048-v3.0.S3.S4",
+    "restype": "quick_app",
+    "name": "Better2048",
+    "description": "全站首个适配Watch S3/S4的Better2048!\n\n适配内容：\n1.完整移植lst大佬的Better2048至小米手表S3/S4\n2.游戏元素，背景等提取自小米手环10版本及9Pro版本\n3.按钮摆放贴合圆表\n4.黑暗模式适配\n\n新增内容：\n1.更多撤回步数（可设置1/5步）\n2.禁用右滑退出\n3.优化内存占用\n4.重写动画（虽然还有bug）\n5.屏幕常亮\n\n修复内容：\n1.关于页面分数显示位置偏移\n2.图片显示错误\n3.黑暗模式贴图错误\n4.分数过高变为科学记数法的神秘bug\n\n已知问题：\n1.合成动画一大堆bug",
+    "preview": [
+      "media/81325.webp",
+      "media/IMG_20261227_004244.webp",
+      "media/IMG_20261227_004308.webp"
+    ],
+    "icon": "media/8545.webp",
+    "cover": "media/mmexport1798353470279.webp",
+    "author": [
+      {
+        "name": "My_King_him",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "米坛版本",
+      "url": "https://www.bandbbs.cn/resources/8545/",
+      "icon": "link"
+    },
+    {
+      "title": "开源仓库",
+      "url": "https://github.com/leset0ng/B2048",
+      "icon": "github-logo"
+    }
+  ],
+  "downloads": {
+    "xmws4": {
+      "version": "3.0",
+      "file_name": "downloads/com.lst.My_King_him.better2048-v3.0.S3.S4.debug.3.0.rpk",
+      "versionCode": 5
+    },
+    "xmws3": {
+      "version": "3.0",
+      "file_name": "downloads/com.lst.My_King_him.better2048-v3.0.S3.S4.debug.3.0.rpk",
+      "versionCode": 5
+    }
+  },
+  "ext": {}
+}
